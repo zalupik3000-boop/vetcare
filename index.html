@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VetCare | Современная ветеринарная клиника</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Vet<span>Care</span></div>
+            <div class="burger"><div></div><div></div><div></div></div>
+            <ul class="nav-links">
+                <li><a href="index.html"><i class="fas fa-home"></i> Главная</a></li>
+                <li><a href="about.html"><i class="fas fa-heartbeat"></i> О нас</a></li>
+                <li><a href="services.html"><i class="fas fa-stethoscope"></i> Услуги</a></li>
+                <li><a href="blog.html"><i class="fas fa-newspaper"></i> Блог</a></li>
+                <li><a href="contacts.html"><i class="fas fa-map-marker-alt"></i> Контакты</a></li>
+                <li><a href="feedback.html"><i class="fas fa-comment-dots"></i> Связь</a></li>
+                <li><a href="faq.html"><i class="fas fa-question-circle"></i> FAQ</a></li>
+                <li><a href="privacy.html"><i class="fas fa-lock"></i> Политика</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Слайдер -->
+        <div class="slider-container">
+            <div class="slider">
+                <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1534361960057-19889db9621e?w=1400');">
+                    <div class="slide-content">
+                        <h2>Забота о ваших питомцах</h2>
+                        <p>Круглосуточная ветеринарная помощь и любовь к животным</p>
+                        <a href="services.html" class="btn"><i class="fas fa-calendar-check"></i> Записаться</a>
+                    </div>
+                </div>
+                <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1583337130417-3346a1be7dee?w=1400');">
+                    <div class="slide-content">
+                        <h2>Современная диагностика</h2>
+                        <p>УЗИ, рентген, лаборатория — всё для здоровья вашего любимца</p>
+                        <a href="services.html" class="btn"><i class="fas fa-microscope"></i> Подробнее</a>
+                    </div>
+                </div>
+                <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1541599540903-216a46ca1bc1?w=1400');">
+                    <div class="slide-content">
+                        <h2>Выезд ветеринара на дом</h2>
+                        <p>Стресс-свободный осмотр в комфортной обстановке</p>
+                        <a href="service-detail.html" class="btn"><i class="fas fa-truck-medical"></i> Узнать</a>
+                    </div>
+                </div>
+            </div>
+            <button class="slider-btn prev"><i class="fas fa-chevron-left"></i></button>
+            <button class="slider-btn next"><i class="fas fa-chevron-right"></i></button>
+        </div>
+
+        <div class="container">
+            <h2>Почему выбирают VetCare</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?w=500" alt="Опытные врачи">
+                    <h3><i class="fas fa-user-md"></i> Опытные врачи</h3>
+                    <p>Специалисты с профильным образованием и стажем от 7 лет</p>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1537151608828-ea2b11777ee8?w=500" alt="Современное оборудование">
+                    <h3><i class="fas fa-microchip"></i> Новейшее оборудование</h3>
+                    <p>Цифровой рентген, УЗИ экспертного класса, своя лаборатория</p>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1541599540903-216a46ca1bc1?w=500" alt="Доступные цены">
+                    <h3><i class="fas fa-ruble-sign"></i> Прозрачные цены</h3>
+                    <p>Фиксированный прайс, никаких скрытых платежей</p>
+                </div>
+            </div>
+
+            <h2>Популярные услуги</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1628009368231-7bb7cfcb0def?w=500" alt="Прием терапевта">
+                    <h3>Прием терапевта</h3>
+                    <p>Осмотр, консультация, назначение лечения</p>
+                    <a href="service-detail.html" class="btn btn-outline"><i class="fas fa-stethoscope"></i> от 900 ₽</a>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1589923158776-cb4480f76b6d?w=500" alt="Вакцинация">
+                    <h3>Вакцинация</h3>
+                    <p>Комплексная защита от инфекций + ветпаспорт</p>
+                    <a href="service-detail.html" class="btn btn-outline"><i class="fas fa-syringe"></i> от 1200 ₽</a>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1534361960057-19889db9621e?w=500" alt="УЗИ">
+                    <h3>УЗИ-диагностика</h3>
+                    <p>Безопасное исследование внутренних органов</p>
+                    <a href="service-detail.html" class="btn btn-outline"><i class="fas fa-waveform"></i> 1500 ₽</a>
+                </div>
+            </div>
+
+            <!-- Дополнительная секция с преимуществами и фоновым цветом -->
+            <div class="section-bg">
+                <h2 style="margin-top: 1rem;">Мы заботимся о вашем времени</h2>
+                <div class="cards-grid" style="margin-bottom: 1rem;">
+                    <div class="card">
+                        <i class="fas fa-clock" style="font-size: 3rem; color: var(--primary); margin-top: 1.5rem;"></i>
+                        <h3>Круглосуточно</h3>
+                        <p>Работаем 24/7, без выходных и праздников</p>
+                    </div>
+                    <div class="card">
+                        <i class="fas fa-car" style="font-size: 3rem; color: var(--primary); margin-top: 1.5rem;"></i>
+                        <h3>Выезд на дом</h3>
+                        <p>Ветеринар приедет к вам в течение часа</p>
+                    </div>
+                    <div class="card">
+                        <i class="fas fa-chart-line" style="font-size: 3rem; color: var(--primary); margin-top: 1.5rem;"></i>
+                        <h3>Современные методики</h3>
+                        <p>Лазерная терапия, эндоскопия, экспресс-анализы</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>VetCare Clinic</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Москва, ул. Ветеринарная, 10</p>
+                <p><i class="fas fa-phone-alt"></i> +7 (999) 456-78-90</p>
+                <p><i class="fas fa-envelope"></i> info@vetcare.ru</p>
+            </div>
+            <div class="footer-section">
+                <h4>Информация</h4>
+                <ul>
+                    <li><a href="about.html">О клинике</a></li>
+                    <li><a href="services.html">Все услуги</a></li>
+                    <li><a href="privacy.html">Политика конфиденциальности</a></li>
+                    <li><a href="faq.html">Вопросы и ответы</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Соцсети</h4>
+                <i class="fab fa-instagram" style="font-size: 1.8rem; margin-right: 12px; transition: 0.2s;"></i>
+                <i class="fab fa-vk" style="font-size: 1.8rem; transition: 0.2s;"></i>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 VetCare — забота, проверенная временем</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
